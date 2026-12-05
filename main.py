@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-ENTRY = "Sorry — I asked the model the same question forty times to be sure, and the invoice arrived first."
+ENTRY = "Sorry — I pinged grok-4.7 forty times on xhigh for one answer. The bill replied first."
 
 
 def main() -> None:
